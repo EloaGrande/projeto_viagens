@@ -1,0 +1,24 @@
+.links {
+    z-index: 12;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    max-width: 100%;
+}
+
+.links p {
+    padding: 20px;
+    font-size: 25px;
+    color: rgb(212, 175, 115) ;
+}
+
+.links a {
+    text-decoration: none;
+}
+
+.links p:hover {
+    color: rgb(138, 110, 77);
+    transition-duration: 0.3s;
+}

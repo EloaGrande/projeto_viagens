@@ -1,0 +1,18 @@
+.corpo_mar {
+    display: flex;
+ }
+ 
+ .corpo_mar p { 
+     display: flex;
+     justify-content: left;
+ }
+ 
+ .corpo_mar img {
+     display: flex ;
+     justify-content: right;
+     margin: 20px;
+     width: 500px;
+     height: 400px;
+     border-radius: 25px;
+     box-shadow: 2px 2px 60px 10px rgba(20, 12, 36, 0.404) ;
+ }

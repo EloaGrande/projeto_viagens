@@ -1,0 +1,21 @@
+.texto {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.37);
+    box-shadow: 10px 10px 50px 80px rgba(0, 0, 0, 0.37);
+    border-radius: 40%;
+}
+
+.texto h2 {
+    font-size: 50px;
+    color:rgb(165, 60, 0);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.texto p {
+    color: rgb(238, 112, 9);
+    font-size: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+
+}

@@ -1,0 +1,12 @@
+.links a {
+    color: black;
+    text-decoration: none;
+    font-style: italic;
+    list-style: none;
+}
+
+.links p {
+    color: black;
+    text-decoration-color: red;
+    appearance: none;
+}

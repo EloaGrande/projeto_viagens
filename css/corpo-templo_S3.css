@@ -1,0 +1,14 @@
+.corpo_templo {
+    display: flex;
+    justify-content: right;
+}
+
+.corpo_templo img {
+    display: flex;
+    justify-content: right;
+    margin: 20px;
+    width: 500px;
+    height: 400px;
+    border-radius: 25px;
+    box-shadow: 2px 2px 60px 10px rgba(36, 12, 12, 0.404) ;
+}

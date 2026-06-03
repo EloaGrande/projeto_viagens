@@ -1,0 +1,27 @@
+.corpo {
+    background-color: rgb(209, 139, 139);
+    box-shadow: 2px 2px 35px 20px rgb(209, 139, 139);
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.corpo p {
+    padding: 40px;
+    font-size: 30px;
+}
+
+.corpo h1 {
+    font-size: 50px;
+    background-color: rgb(245, 218, 218);
+    padding: 5px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 2px 2px 40px 20px rgb(245, 218, 218);
+}
+
+.corpo h2 {
+    font-size: 35px;
+    background-color: rgb(245, 218, 218);
+    padding: 5px;
+    border-radius: 5px;
+}
